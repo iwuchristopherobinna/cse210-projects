@@ -2,9 +2,9 @@ using System;
 
 /*
  * Exceeding Requirements :
- * - Added input validation for menu choices and session durations so that invalid entries do not crash the app.
+ * - I added input validation for menu choices and session durations so that invalid entries will not crash the program
  * - Ignored whitespace entries in the Listing Activity.
- * - Handled multiple digit countdowns by erasing the exact number of characters printed.
+ * - I also handled multiple digit countdowns by erasing the exact number of characters printed.
  */
 
 class Program
